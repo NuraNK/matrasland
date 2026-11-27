@@ -8,11 +8,11 @@
 
 var SITE = {
   // Номер WhatsApp: только цифры, без + и пробелов
-  whatsapp: '77000000000',
+  whatsapp: '77474077379',
   // Ссылка на ваш Instagram
-  instagram: 'https://instagram.com/matrasland',
+  instagram: 'https://www.instagram.com/matrasland.kz',
   // Телефон, как он будет показан на сайте
-  phone: '+7 700 000 00 00'
+  phone: '+7 747 407 73 79'
 };
 
 /* ---------- МАТРАСЫ ----------
