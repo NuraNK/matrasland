@@ -15,6 +15,9 @@ html{scroll-behavior:smooth}
 body{margin:0;background:#F5F7FA}
 a{color:#14213D}a:hover{color:#2B59C3}
 img{max-width:100%}
+#products{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media (max-width:900px){#products{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){#products{grid-template-columns:1fr}}
 @media (max-width:640px){
   header nav{display:none!important}
   h1{font-size:38px!important}
@@ -65,7 +68,7 @@ WhatsApp
 <div style="display: flex; flex-wrap: wrap; gap: 32px; padding-top: 16px">
 <div><div style="font-size: 28px; font-weight: 800">до 40%</div><div style="font-size: 14px; color: #A9B8DD">скидки на модели</div></div>
 <div><div style="font-size: 28px; font-weight: 800">14 дней</div><div style="font-size: 14px; color: #A9B8DD">на возврат</div></div>
-<div><div style="font-size: 28px; font-weight: 800">[N] лет</div><div style="font-size: 14px; color: #A9B8DD">гарантия</div></div>
+<div><div style="font-size: 28px; font-weight: 800">1 год</div><div style="font-size: 14px; color: #A9B8DD">гарантия</div></div>
 </div>
 </div>
 <div style="flex: 1 1 420px; min-width: 0; height: 460px; border-radius: 28px; background: #22325A; border: 2px dashed #5A6E9C; display: flex; align-items: center; justify-content: center; color: #A9B8DD; font-size: 16px; font-weight: 600; text-align: center; padding: 24px; box-sizing: border-box">[Фото матраса в интерьере спальни]</div>
@@ -93,7 +96,7 @@ WhatsApp
 <div style="flex: 1 1 240px; background: #FFFFFF; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
 <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#2B59C3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"></path><path d="M8.5 12l2.5 2.5 4.5-5"></path></svg>
 <h3 style="margin: 0; font-size: 20px; font-weight: 700">Гарантия и возврат</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.5; color: #4A5875">Гарантия [N] лет. Не подошёл — вернём в течение 14 дней.</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.5; color: #4A5875">Гарантия 1 год. Не подошёл — вернём в течение 14 дней.</p>
 </div>
 </div>
 </section>
@@ -103,7 +106,7 @@ WhatsApp
 <h2 style="margin: 0; font-size: 40px; font-weight: 800; letter-spacing: -0.02em">Каталог</h2>
 <p style="margin: 0; font-size: 16px; color: #4A5875">Подарок: подушка к каждому матрасу</p>
 </div>
-<div id="products" style="display: flex; flex-wrap: wrap; gap: 20px">
+<div id="products">
 </div>
 </section>
 
@@ -143,8 +146,8 @@ Instagram
 </div>
 <div style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 8px; font-size: 15px; line-height: 1.6">
 <div style="color: #FFFFFF; font-weight: 700">Адрес</div>
-<div>[Город, улица, дом]</div>
-<div>Ежедневно 10:00–19:00</div>
+<div>Уточните у менеджера, даст вам  ближаший адрес😉</div>
+<div>Ежедневно 10:00–22:00</div>
 </div>
 <div style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 8px; font-size: 15px">
 <div style="color: #FFFFFF; font-weight: 700">Связаться</div>
@@ -169,7 +172,7 @@ Instagram
   PRODUCTS.forEach(function(p){
     var photo=p.photo?'<img src="'+e(p.photo)+'" alt="'+e(p.name)+'" loading="lazy" style="width: 100%; height: 200px; object-fit: cover; display: block">':'<div style="height: 200px; background: #E6ECF5; display: flex; align-items: center; justify-content: center; color: #4A5875; font-size: 14px; font-weight: 600">[Фото]</div>';
     var order=wa+'?text='+encodeURIComponent('Здравствуйте! Хочу заказать матрас «'+p.name+'»');
-    html+=`<article style="flex: 1 1 260px; background: #FFFFFF; border-radius: 20px; overflow: hidden; display: flex; flex-direction: column">
+    html+=`<article style="background: #FFFFFF; border-radius: 20px; overflow: hidden; display: flex; flex-direction: column">
 ${photo}
 <div style="padding: 24px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
 <div style="font-size: 13px; font-weight: 700; color: #2B59C3; text-transform: uppercase; letter-spacing: 0.06em">${e(p.tag)}</div>
